@@ -1,9 +1,9 @@
 ---
-name: project-setup
+name: projects
 description: Sean Kelleher's rules for what every project contains. Use when creating a project, or when adding or changing its README, AGENTS.md, Dockerfile, dock.yaml, Justfile, CI, dependencies, version number or releases.
 ---
 
-# Project setup
+# Projects
 
 Read [`docs/projects.md`](../../docs/projects.md) before you start, and follow
 it. The path is relative to the directory of this skill.

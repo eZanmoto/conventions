@@ -36,7 +36,7 @@ Once the plugin is installed, Claude Code uses the following skills when they're
 relevant:
 
 * `conventions:git`
-* `conventions:project-setup`
+* `conventions:projects`
 * `conventions:rust`
 * `conventions:vue`
 
