@@ -1,0 +1,9 @@
+{
+  "name": "conventions",
+  "description": "Sean Kelleher's conventions for Git, projects, Rust tools and Vue web apps",
+  "author": {
+    "name": "Sean Kelleher"
+  },
+  "repository": "https://github.com/eZanmoto/conventions",
+  "license": "MIT"
+}

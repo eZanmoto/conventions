@@ -1,0 +1,14 @@
+{
+  "name": "ezanmoto",
+  "description": "Plugins by Sean Kelleher",
+  "owner": {
+    "name": "Sean Kelleher"
+  },
+  "plugins": [
+    {
+      "name": "conventions",
+      "source": "./",
+      "description": "Sean Kelleher's conventions for Git, projects, Rust tools and Vue web apps"
+    }
+  ]
+}

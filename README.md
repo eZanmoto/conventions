@@ -5,7 +5,8 @@ About
 -----
 
 This project contains the conventions that I use for my projects. They're
-written for people and for AI tools.
+written for people and for AI tools, and are also packaged as skills for
+[Claude Code](https://claude.com/claude-code).
 
 Overview
 --------
@@ -16,13 +17,31 @@ Overview
 * [Rust code style](docs/rust_style.md): How Rust code is formatted
 * [Vue web apps](docs/vue.md): Tools, source layout, components and style
 
+Installation
+------------
+
+The conventions can be read without installing anything. To add the skills to
+Claude Code, run the following in it:
+
+    /plugin marketplace add eZanmoto/conventions
+    /plugin install conventions@ezanmoto
+
 Usage
 -----
 
 Projects refer to the conventions from their `AGENTS.md`; see "`AGENTS.md`" in
 [`docs/projects.md`](docs/projects.md).
 
+Once the plugin is installed, Claude Code uses the following skills when they're
+relevant:
+
+* `conventions:git`
+* `conventions:project-setup`
+* `conventions:rust`
+* `conventions:vue`
+
 Development
 -----------
 
-The rules are in `docs/`.
+The rules are in `docs/`. The skills in `skills/` refer to these documents, so
+rules only need to be changed in one place.
