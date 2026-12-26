@@ -6,7 +6,8 @@ About
 
 This document describes what every project has in common, regardless of its
 language. See [`rust.md`](rust.md) and [`vue.md`](vue.md) for the rules that are
-specific to those kinds of project.
+specific to those kinds of project, and [`code_style.md`](code_style.md) for how
+code is written.
 
 Files
 -----

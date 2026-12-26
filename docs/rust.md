@@ -6,7 +6,7 @@ About
 
 This document describes how command-line tools are written in Rust. It builds on
 the rules in [`projects.md`](projects.md). Code style is covered in
-[`rust_style.md`](rust_style.md).
+[`code_style.md`](code_style.md) and [`rust_style.md`](rust_style.md).
 
 Source layout
 -------------

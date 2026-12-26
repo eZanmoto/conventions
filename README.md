@@ -13,6 +13,7 @@ Overview
 
 * [Git](docs/git.md): Commits, branches, pull requests and merging
 * [Projects](docs/projects.md): What every project has in common
+* [Code style](docs/code_style.md): Names, comments, formatting and shell code
 * [Rust tools](docs/rust.md): Source layout, errors and tests
 * [Rust code style](docs/rust_style.md): How Rust code is formatted
 * [Vue web apps](docs/vue.md): Tools, source layout, components and style
@@ -37,6 +38,7 @@ relevant:
 
 * `conventions:git`
 * `conventions:projects`
+* `conventions:style`
 * `conventions:rust`
 * `conventions:vue`
 

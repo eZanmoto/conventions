@@ -9,7 +9,8 @@ Read these before you start, and follow them. The paths are relative to the
 directory of this skill.
 
 - [`docs/rust.md`](../../docs/rust.md): source layout, errors and tests
-- [`docs/rust_style.md`](../../docs/rust_style.md): code style
+- [`docs/code_style.md`](../../docs/code_style.md): style in every language
+- [`docs/rust_style.md`](../../docs/rust_style.md): style in Rust
 
 Don't run `rustfmt` or `cargo fmt`, because they undo the style rules. The
 linters don't check all of these rules, so check your changes against

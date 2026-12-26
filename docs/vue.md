@@ -58,7 +58,8 @@ Database
 Style
 -----
 
-Style is decided by tools, and there are no written style rules beyond them:
+Formatting is decided by tools. The rules in [`code_style.md`](code_style.md),
+such as those for names and comments, also apply.
 
 * Prettier, with its default settings, for formatting
 * ESLint for JavaScript, TypeScript and Vue

@@ -159,7 +159,8 @@ it opens a PR:
 * There are appropriate, well-designed tests.
 * Names are clear, and comments mostly explain why instead of what.
 * The documentation is up to date.
-* The code follows the style of the project's language.
+* The code follows [`code_style.md`](code_style.md) and the style of its
+  language.
 
 ### Proofs of concept
 

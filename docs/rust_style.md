@@ -4,7 +4,8 @@ Rust Code Style
 About
 -----
 
-This document outlines the code style conventions used in Rust projects.
+This document outlines the code style conventions used in Rust projects. It adds
+to the rules for all languages in [`code_style.md`](code_style.md).
 
 `rustfmt`
 ---------
