@@ -96,7 +96,9 @@ GitHub Actions runs `just check` for every PR and for `main`. It does this using
 Dock, so that the checks run in the environment defined by `build.Dockerfile`,
 in the same way as they're run locally:
 
-    dock run-in build-env: just check
+    dock run-in build: just check
+
+The environment is called `build` in `dock.yaml`.
 
 Decisions
 ---------
